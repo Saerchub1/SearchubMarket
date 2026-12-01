@@ -37,8 +37,6 @@
 (async()=>{
 "use strict";
 const nl=()=>{};
-for(const m of ["log","info","warn","error","debug","trace","dir","table"])console[m]=nl;
-setInterval(()=>console.clear(),1000);
 addEventListener("contextmenu",e=>e.preventDefault());
 addEventListener("keydown",e=>{
   const k=e.key.toLowerCase();
